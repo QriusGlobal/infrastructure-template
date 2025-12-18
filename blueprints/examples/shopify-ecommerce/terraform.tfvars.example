@@ -1,0 +1,95 @@
+# =============================================================================
+# SHOPIFY E-COMMERCE STORE CONFIGURATION
+# Copy this file to terraform.tfvars and fill in your values
+# =============================================================================
+
+# Store Information
+store_name  = "My Awesome Store"
+domain      = "shop.acme.com"
+environment = "production"
+
+# Email Configuration
+admin_email     = "admin@mycompany.com"
+wholesale_email = "wholesale@mycompany.com"  # Optional
+marketing_email = "marketing@mycompany.com"  # Optional
+
+# Email Provider
+# Option 1: ForwardEmail ($3/month, unlimited domains)
+# Option 2: Google Workspace ($6/user/month, full productivity suite)
+email_provider = "forwardemail"
+
+# API Credentials (get these from respective dashboards)
+cloudflare_api_token   = "YOUR_CLOUDFLARE_API_TOKEN"
+cloudflare_zone_id     = "YOUR_CLOUDFLARE_ZONE_ID"
+forwardemail_api_key   = "YOUR_FORWARDEMAIL_API_KEY"
+
+# Shopify Configuration
+shopify_ip = "23.227.38.32"  # Verify this in your Shopify admin
+
+# Optional: Shop subdomain (shop.yourdomain.com)
+enable_shop_subdomain = false
+
+# Optional: Webhook automation
+enable_webhooks       = false
+webhook_endpoint_ip   = ""
+
+# =============================================================================
+# HOW TO GET API CREDENTIALS
+# =============================================================================
+
+# Cloudflare:
+# 1. Go to: https://dash.cloudflare.com/profile/api-tokens
+# 2. Create token with permissions: Zone:DNS:Edit, Zone:Zone:Read
+# 3. Scope to your domain's zone
+# 4. Copy token to cloudflare_api_token above
+# 5. Get zone ID from domain overview page
+
+# ForwardEmail:
+# 1. Sign up at: https://forwardemail.net
+# 2. Go to: https://forwardemail.net/en/my-account/security
+# 3. Generate API key
+# 4. Copy to forwardemail_api_key above
+# Cost: $3/month for Enhanced Protection plan
+
+# Google Workspace (if using instead of ForwardEmail):
+# 1. Sign up at: https://workspace.google.com
+# 2. Follow setup wizard for domain
+# 3. Create service account in Google Cloud Console
+# 4. Enable domain-wide delegation
+# 5. Download JSON credentials
+# Cost: $6/user/month for Business Starter
+
+# =============================================================================
+# ESTIMATED COSTS
+# =============================================================================
+
+# ForwardEmail option:
+# - ForwardEmail: $3/month
+# - Cloudflare: Free
+# - Total: $3/month
+
+# Google Workspace option:
+# - Google Workspace: $6/user/month (minimum 1 user)
+# - Cloudflare: Free
+# - Total: $6/month (for 1 user)
+
+# =============================================================================
+# DEPLOYMENT COMMANDS
+# =============================================================================
+
+# 1. Copy this file:
+#    cp terraform.tfvars.example terraform.tfvars
+#
+# 2. Fill in your values above
+#
+# 3. Initialize Terraform:
+#    terraform init
+#
+# 4. Preview changes:
+#    terraform plan
+#
+# 5. Deploy:
+#    terraform apply
+#
+# 6. Get outputs:
+#    terraform output

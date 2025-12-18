@@ -1,0 +1,23 @@
+# =============================================================================
+# TERRAFORM VARIABLES - qrius.global
+# Copy to terraform.tfvars and fill in values
+# =============================================================================
+
+# Domain configuration
+domain = "qrius.global"
+
+# Cloudflare Zone ID
+# Get from: https://dash.cloudflare.com/ → qrius.global → Overview → Zone ID (right sidebar)
+cloudflare_zone_id = "YOUR_ZONE_ID_HERE"
+
+# Cloudflare API Token
+# Create at: https://dash.cloudflare.com/profile/api-tokens
+# Required permissions:
+#   - Zone:DNS:Edit
+#   - Zone:Zone Settings:Edit
+#   - Zone:Zone:Read
+# Scope: Include qrius.global zone (can use same token as flyrun.ai if updated)
+cloudflare_api_token = "YOUR_API_TOKEN_HERE"
+
+# Root IP (optional - defaults to GitHub Pages)
+# root_ip = "185.199.108.153"

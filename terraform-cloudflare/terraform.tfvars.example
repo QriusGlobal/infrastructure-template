@@ -1,0 +1,16 @@
+# =============================================================================
+# TERRAFORM VARIABLES - flyrun.ai (ForwardEmail example)
+# Copy to terraform.tfvars and fill in values
+# =============================================================================
+
+# Cloudflare Zone ID (from dashboard)
+zone_id = "YOUR_ZONE_ID_HERE"
+
+# Primary email recipient for all aliases
+primary_email_recipient = "admin@yourdomain.com"
+
+# ForwardEmail API key
+forwardemail_api_key = "YOUR_FORWARDEMAIL_API_KEY"
+
+# Cloudflare API token
+cloudflare_api_token = "YOUR_CLOUDFLARE_API_TOKEN"
